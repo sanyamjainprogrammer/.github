@@ -84,5 +84,5 @@ Building lightweight web applications, client-side AI tools, and automated workf
 ## 📊 GitHub Overview
 
 <p>
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=dev-sanyamjain&show_icons=true&theme=transparent&hide_border=true&title_color=2F81F7&text_color=8B949E&icon_color=2F81F7" alt="Sanyam Jain's GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dev-sanyamjain&layout=compact&theme=transparent&hide_border=true&title
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=sanyamjainprogrammer&show_icons=true&theme=transparent&hide_border=true&title_color=2F81F7&text_color=8B949E&icon_color=2F81F7" alt="Sanyam Jain's GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sanyamjainprogrammer&layout=compact&theme=transparent&hide_border=true&title
