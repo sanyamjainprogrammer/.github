@@ -14,7 +14,7 @@ Building lightweight web applications, client-side AI tools, and automated workf
 
 ## 🚀 Featured Work
 
-- **[Project Name](https://github.com/sanyamjainprogrammer/21-days-to-fear-book-and-chapter-rewiew)** — it is a repo which contains book review for 21 days of fear novel and empty printable chapter review the tech of html and css is used.
+- **[21 days to fear book and chapter review](https://github.com/sanyamjainprogrammer/21-days-to-fear-book-and-chapter-rewiew)** — it is a repo which contains book review for 21 days of fear novel and empty printable chapter review the tech of html and css is used.
 <!--
 - **[Project Name](https://github.com/dev-sanyamjain/repo-name)** — Brief one-line description of what it does and the tech used.
 - **[Project Name](https://github.com/dev-sanyamjain/repo-name)** — Brief one-line description of what it does and the tech used.
